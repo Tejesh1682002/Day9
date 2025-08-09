@@ -1,0 +1,138 @@
+.container{
+    border:6px solid;
+    height:470px;
+    width:300px;
+    margin-left: 550px;
+    border-radius: 50px;
+    background-color:lightgrey;
+}
+.child{
+    display:flex;
+    border:1px solid black;
+    height:30px;
+    width:295px;
+    padding-left: 2px;
+    margin-bottom: 5px;
+    border-top-left-radius: 100px;
+    border-top-right-radius: 100px;
+    background-color: lightgreen;
+}
+.subchild{
+    padding-left: 10px;
+}
+.subchild1{
+    padding-left: 10px;
+    padding-top: 5px;
+}
+.child1{
+    /* border:1px solid; */
+    border-radius: 5px;
+    width:50px;
+    background-color:white;
+    padding-left: 10px;
+    margin-left: 110px;
+    position:fixed;
+}
+.child2{
+    /* border:1px solid; */
+    height:20px;
+    border-radius: 5px;
+    width:50px;
+    margin-left: 230px;
+    background-color: white;
+    padding-left: 5px;
+}
+.child3{
+    /* border:1px solid; */
+    height:20px;
+    border-radius: 5px;
+    width:50%;
+    margin-left: 130px;
+    background-color: white;
+    padding-left: 5px;
+}
+.child4{
+    /* border:1px solid; */
+    height:20px;
+    border-radius: 5px;
+    width:50%;
+    /* margin-left: 130px; */
+    background-color: white;
+    padding-left: 5px;
+}
+.child5{
+    /* border:1px solid; */
+    height:20px;
+    border-radius: 5px;
+    width:63%;
+    margin-left: 90px;
+    background-color: white;
+    padding-left: 5px;
+}
+.child6{
+    /* border:1px solid; */
+    height:20px;
+    border-radius: 5px;
+    width:35%;
+    /* margin-left: 90px; */
+    background-color: white;
+    padding-left: 5px;
+}
+.child7{
+    /* border:1px solid; */
+    height:20px;
+    border-radius: 5px;
+    width:65%;
+    margin-left: 85px;
+    background-color: white;
+    padding-left: 5px;
+}
+.child8{
+    /* border:1px solid; */
+    height:20px;
+    border-radius: 5px;
+    width:20%;
+    /* margin-left: 85px; */
+    background-color: white;
+    padding-left: 5px;
+}
+.child9{
+    /* border:1px solid; */
+    height:20px;
+    border-radius: 5px;
+    width:83%;
+    margin-left: 40px;
+    background-color: white;
+    padding-left: 5px;
+}
+.child10{
+    /* border:1px solid; */
+    height:20px;
+    border-radius: 5px;
+    width:25%;
+    /* margin-left: 85px; */
+    background-color: white;
+    padding-left: 5px;
+}
+.container1{
+    /* border:2px solid; */
+    height:70px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+.subchild2{
+    display: flex;
+    border:2px solid white;
+    height:40px;
+    width:250px;
+    border-radius: 50px;
+    margin-bottom: 20px;
+    background-color: white;
+}
+.subchild3{
+    /* border:1px solid; */
+    width:5px;
+    padding-left: 30px;
+    padding-top: 10px;
+
+}
